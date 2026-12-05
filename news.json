@@ -1,69 +1,90 @@
 {
-  "updatedAt": "2026-12-04T03:24:44.581Z",
+  "updatedAt": "2026-12-05T02:45:21.349Z",
   "attribution": "News links discovered through GDELT Project",
   "articles": [
     {
-      "category": "Technology",
-      "title": "US Senator seeks  complete accounting  of Nvidia chips shipped to Southeast Asia as Huang disputes Singapore 22 pc share",
-      "url": "https://www.prokerala.com/news/articles/a1844551.html",
-      "source": "prokerala.com",
-      "date": "2026-12-04T02:30:00Z"
+      "category": "India",
+      "title": "Azerbaijani travel bloggers spotlight India cultural richness , spiritual depth",
+      "url": "https://ianslive.in/azerbaijani-travel-bloggers-spotlight-indias-cultural-richness-spiritual-depth--20261204151333",
+      "source": "ianslive.in",
+      "date": "2026-12-04T11:00:00Z"
     },
     {
-      "category": "Technology",
-      "title": "Meet the Aussie singer chasing Swedish Idol glory",
-      "url": "https://www.singletonargus.com.au/story/9403285/meet-the-aussie-singer-chasing-swedish-idol-glory/",
-      "source": "singletonargus.com.au",
-      "date": "2026-12-04T02:30:00Z"
+      "category": "India",
+      "title": "FAO Food Price Index Falls in November on Maize , Sugar Dip",
+      "url": "https://www.miragenews.com/fao-food-price-index-falls-in-november-on-maize-1788749/",
+      "source": "miragenews.com",
+      "date": "2026-12-04T11:00:00Z"
     },
     {
-      "category": "Technology",
-      "title": "Kioxia Develops High - Accuracy , Interpretable Visual AI Technology",
-      "url": "https://www.recorder.ca/press-releases/business-wire/kioxia-develops-high-accuracy-interpretable-visual-ai-technology/",
-      "source": "recorder.ca",
-      "date": "2026-12-04T02:30:00Z"
+      "category": "India",
+      "title": "What is India solar manufacturing ecosystem ? ",
+      "url": "https://www.downtoearth.org.in/renewable-energy/what-is-indias-solar-manufacturing-ecosystem",
+      "source": "downtoearth.org.in",
+      "date": "2026-12-04T11:00:00Z"
     },
     {
-      "category": "Technology",
-      "title": "JAY GOLDBERG : Ford , Carney scoring  own goals  in trade war",
-      "url": "https://torontosun.com/opinion/columnists/jay-goldberg-ford-and-carney-scoring-own-goals-as-trade-war-drags-on",
-      "source": "torontosun.com",
-      "date": "2026-12-04T02:30:00Z"
+      "category": "India",
+      "title": "Maatrubhumi Public Review : Salman Khan Film Opens To Mixed Reactions",
+      "url": "https://www.mensxp.com/entertainment/bollywood/187100-maatrubhumi-public-reactions-salman-khan-chitrangada-singh-battle-of-galwan.html",
+      "source": "mensxp.com",
+      "date": "2026-12-04T11:00:00Z"
     },
     {
-      "category": "Technology",
-      "title": "Uptime Is Sovereign",
-      "url": "https://www.hub-4.com/news/uptime-is-sovereign",
-      "source": "hub-4.com",
-      "date": "2026-12-04T02:30:00Z"
+      "category": "India",
+      "title": "Safe , Comfortable , Independent : How Bullet Train Stations Will Ensure Accessibility",
+      "url": "https://cobrapost.com/blog/safe-comfortable-independent-how-bullet-train-stations-will-ensure-accessibility",
+      "source": "cobrapost.com",
+      "date": "2026-12-04T11:00:00Z"
     },
     {
-      "category": "Technology",
-      "title": "Hyperliquid Faces Regulatory Risk Despite DEX Lead : Neuner",
-      "url": "https://cointelegraph.com/news/hyperliquids-biggest-risk-is-regulation-says-ran-neuner?t=hyperliquid%C3%A2%C2%80%C2%99s%20biggest%20risk%20is%20regulation,%20says%20ran%20neuner&fnp_t=1796349940.1bbf6747f8af8922",
-      "source": "cointelegraph.com",
-      "date": "2026-12-04T02:30:00Z"
+      "category": "India",
+      "title": "Acerpure launches next - generation TV portfolio with JioGames integration",
+      "url": "https://timesofindia.indiatimes.com/technology/tv-television/acerpure-launches-next-generation-tv-portfolio-with-jiogames-integration/articleshow/136448395.cms",
+      "source": "timesofindia.indiatimes.com",
+      "date": "2026-12-04T11:00:00Z"
     },
     {
-      "category": "Technology",
-      "title": "AI - cyber threat : NSA calls for  immediate transition to post - quantum cryptography  – World Tribune : U . S . Politics and Culture , Geostrategy , China , North Korea , Corporate Watch , Media Watch",
-      "url": "https://worldtribune.com/ai-cyber-threat-nsa-calls-for-immediate-transition-to-post-quantum-cryptography/",
-      "source": "worldtribune.com",
-      "date": "2026-12-04T02:30:00Z"
+      "category": "India",
+      "title": "Owaisi hits back at Rahul Gandhi over delimitation vote , says  I didnt run away , I abstained  ",
+      "url": "https://www.hindustantimes.com/india-news/owaisi-hits-back-at-rahul-gandhi-over-delimitation-vote-says-i-didnt-run-away-i-abstained-101796380205543.html",
+      "source": "hindustantimes.com",
+      "date": "2026-12-04T11:00:00Z"
     },
     {
-      "category": "Technology",
-      "title": "FBM KLCI stages mild rebound in early trade but stays below 1 , 600",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/fbm-klci-stages-mild-rebound-in-early-trade-but-stays-below-1600",
-      "source": "thestar.com.my",
-      "date": "2026-12-04T02:30:00Z"
+      "category": "India",
+      "title": "Tiger Global tax case : CBDT eases treaty rules , offers relief to foreign investors on legacy investments",
+      "url": "https://www.businesstoday.in/latest/corporate/story/tiger-global-tax-case-cbdt-eases-treaty-rules-offers-relief-to-foreign-investors-on-legacy-investments-571334-2026-12-04",
+      "source": "businesstoday.in",
+      "date": "2026-12-04T11:00:00Z"
     },
     {
-      "category": "Technology",
-      "title": "Cattle futures rebound after Wednesday limit - down drop - CME",
-      "url": "https://www.thecattlesite.com/news/cattle-futures-rebound-after-wednesdays-limit-down-drop-cme",
-      "source": "thecattlesite.com",
-      "date": "2026-12-04T02:30:00Z"
+      "category": "India",
+      "title": "Chandigarh University Uttar Pradesh Signs MoU with PISARV Innovations to Advance Collaboration in AI , Drone & Aerospace Technologies",
+      "url": "https://www.thehindu.com/brandhub/pr-release/chandigarh-university-uttar-pradesh-signs-mou-with-pisarv-innovations-to-advance-collaboration-in-ai-drone-aerospace-technologies/article71776580.ece",
+      "source": "thehindu.com",
+      "date": "2026-12-04T11:00:00Z"
+    },
+    {
+      "category": "India",
+      "title": "OECD lifts global growth forecasts as economy weathers energy shock",
+      "url": "https://www.aol.com/articles/oecd-lifts-global-growth-forecasts-100521000.html",
+      "source": "aol.com",
+      "date": "2026-12-04T11:00:00Z"
+    },
+    {
+      "category": "India",
+      "title": "RBI says no systemic risk from gold loans : What it means for gold prices and borrowers",
+      "url": "https://www.ibtimes.co.in/rbi-says-no-systemic-risk-gold-loans-what-it-means-gold-prices-borrowers-908898",
+      "source": "ibtimes.co.in",
+      "date": "2026-12-04T11:00:00Z"
+    },
+    {
+      "category": "India",
+      "title": "Concerned India condemns attacks on commercial shipping , guarantees safety to its seafaring community",
+      "url": "https://ianslive.in/concerned-india-condemns-attacks-on-commercial-shipping-guarantees-safety-to-its-seafaring-community--20261204155253",
+      "source": "ianslive.in",
+      "date": "2026-12-04T11:00:00Z"
     }
   ]
 }
