@@ -1,48 +1,83 @@
 {
-  "updatedAt": "2026-12-09T02:51:53.965Z",
+  "updatedAt": "2026-12-12T03:11:58.324Z",
   "attribution": "News links discovered through GDELT Project",
   "articles": [
     {
-      "category": "India",
-      "title": "Australia , India look to deepen agtech partnerships beyond traditional farm trade",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/australia-india-look-to-deepen-agtech-partnerships-beyond-traditional-farm-trade/article71792134.ece",
-      "source": "thehindubusinessline.com",
-      "date": "2026-12-08T17:15:00Z"
+      "category": "World",
+      "title": "Could California Pull the Plug on AI ? Gavin Newsom Signs New Executive Order",
+      "url": "https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order/",
+      "source": "ivn.us",
+      "date": "2026-12-12T01:30:00Z"
     },
     {
-      "category": "India",
-      "title": "Middle East airspace curbs added 73 million km to airline flights : IATA",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/middle-east-airspace-curbs-added-73-million-km-to-airline-flights-iata/articleshow/136567973.cms",
-      "source": "timesofindia.indiatimes.com",
-      "date": "2026-12-08T17:15:00Z"
+      "category": "World",
+      "title": "Wisdom , believed to be the world oldest wild bird , spotted by biologist on Hawaiian island",
+      "url": "https://www.dailygazette.com/hv360/ap/national/wisdom-believed-to-be-the-worlds-oldest-wild-bird-spotted-by-biologist-on-hawaiian-island/article_22a1d86f-4fff-5019-b02e-a3602b1b18af.html",
+      "source": "dailygazette.com",
+      "date": "2026-12-12T01:30:00Z"
     },
     {
-      "category": "India",
-      "title": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
-      "url": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece",
-      "source": "thehindubusinessline.com",
-      "date": "2026-12-08T17:15:00Z"
+      "category": "World",
+      "title": "Most data centers arent eyeing Texas for its tax incentives",
+      "url": "https://www.texastribune.org/2026/12/11/texas-data-centers-tax-breaks-incentives-abatements/",
+      "source": "texastribune.org",
+      "date": "2026-12-12T01:30:00Z"
     },
     {
-      "category": "India",
-      "title": "India eye team gold medal sweep at World Archery Para Series in Dubai",
-      "url": "https://ianslive.in/india-eye-team-gold-medal-sweep-at-world-archery-para-series-in-dubai--20261208214452",
-      "source": "ianslive.in",
-      "date": "2026-12-08T17:15:00Z"
+      "category": "World",
+      "title": "Pope Leo XIV orders apostolic visitation to Diocese of Las Cruces , New Mexico after local complaints",
+      "url": "https://news.crossmap.com/2026/12/11/pope-leo-xiv-orders-apostolic-visitation-to-diocese-of-las-cruces-new-mexico-after-local/",
+      "source": "news.crossmap.com",
+      "date": "2026-12-12T01:30:00Z"
     },
     {
-      "category": "India",
-      "title": "WhatsApp Users in UAE with Indian Numbers Must Keep SIM in Phone : New Directive Explained",
-      "url": "https://gulfnews.com/technology/whatsapp-users-in-uae-with-indian-numbers-must-keep-linked-sim-in-their-phone-1.500775781",
-      "source": "gulfnews.com",
-      "date": "2026-12-08T17:15:00Z"
+      "category": "World",
+      "title": "In election focused on affordability , voters in this California city doubled a soda tax",
+      "url": "https://www.capradio.org/articles/2026/12/11/in-election-focused-on-affordability-voters-in-this-california-city-doubled-a-soda-tax/",
+      "source": "capradio.org",
+      "date": "2026-12-12T01:30:00Z"
     },
     {
-      "category": "India",
-      "title": "World News Quick Take - Taipei Times",
-      "url": "https://www.taipeitimes.com/News/world/archives/2026/12/09/2003869163",
-      "source": "taipeitimes.com",
-      "date": "2026-12-08T17:15:00Z"
+      "category": "World",
+      "title": "Chef José Andrés talks about the chaos of working dinner service early in his career",
+      "url": "https://www.wknofm.org/culture-npr/2026-12-11/chef-jose-andres-talks-about-the-chaos-of-working-dinner-service-early-in-his-career",
+      "source": "wknofm.org",
+      "date": "2026-12-12T01:30:00Z"
+    },
+    {
+      "category": "World",
+      "title": "Christian Doctors Challenge Law Requiring Them to Promote Euthanasia",
+      "url": "https://news.crossmap.com/2026/12/11/christian-doctors-challenge-law-requiring-them-to-promote-euthanasia/",
+      "source": "news.crossmap.com",
+      "date": "2026-12-12T01:30:00Z"
+    },
+    {
+      "category": "World",
+      "title": "Two dead , including gunman , in US mosque shooting",
+      "url": "https://www.examiner.com.au/story/9407833/two-dead-including-gunman-in-us-mosque-shooting/",
+      "source": "examiner.com.au",
+      "date": "2026-12-12T01:30:00Z"
+    },
+    {
+      "category": "World",
+      "title": "How insurance quietly reshapes our homes",
+      "url": "https://www.wknofm.org/2026-12-11/how-insurance-quietly-reshapes-our-homes",
+      "source": "wknofm.org",
+      "date": "2026-12-12T01:30:00Z"
+    },
+    {
+      "category": "World",
+      "title": "Ontario agribusiness course gets $100k boost from USDA grant",
+      "url": "https://www.richlandsource.com/2026/12/11/ontario-agribusiness-course-gets-100k-boost-from-usda-grant/",
+      "source": "richlandsource.com",
+      "date": "2026-12-12T01:30:00Z"
+    },
+    {
+      "category": "World",
+      "title": "BBC News - BBC News 01 : 00 - BBC Sounds",
+      "url": "https://www.bbc.co.uk/sounds/play/curation/m001bm45/p0psv43s",
+      "source": "bbc.co.uk",
+      "date": "2026-12-12T01:30:00Z"
     }
   ]
 }
