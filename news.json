@@ -1,174 +1,167 @@
 {
-  "updatedAt": "2026-12-19T02:21:23.965Z",
+  "updatedAt": "2026-12-24T02:29:01.751Z",
   "attribution": "News links discovered through GDELT Project",
   "articles": [
     {
       "category": "Technology",
-      "title": "Aussies urged not to panic buy amid cyber crisis",
-      "url": "https://www.odt.co.nz/news/world/aussies-urged-not-to-panic-buy-amid-cyber-crisis-uqy2y70b",
-      "source": "odt.co.nz",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "NAED Opens Online University Program to Train the Engineers Who Will Power the Next Generation of Satellites on Its PV - 1 and PV - 2 Tandem Space Cell Lines",
+      "url": "https://www.standard-freeholder.com/press-releases/globe-newswire/naed-opens-online-university-program-to-train-the-engineers-who-will-power-the-next-generation-of-satellites-on-its-pv-1-and-pv-2-tandem-space-cell-lines/",
+      "source": "standard-freeholder.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Technology",
-      "title": "Magrathea advances US magnesium plant toward construction in Utah",
-      "url": "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/",
-      "source": "mining.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Chatbots popular , but many residents are wary , survey shows",
+      "url": "https://ctmirror.org/2026/12/23/chatbots-popular-but-many-residents-are-wary-survey-shows/",
+      "source": "ctmirror.org",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Technology",
-      "title": "Ghana must consider restrictions on social media access for children under 16 – Apaak – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/19/ghana-must-consider-restrictions-on-social-media-access-for-children-under-16-apaak-33/",
-      "source": "ghanamma.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Trump administration says the US , China have agreed to extend their trade truce",
+      "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+      "source": "wcvb.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Technology",
-      "title": "Can AI Help Us Hear The Rivers ? ",
-      "url": "https://kashmirreader.com/2026/12/19/can-ai-help-us-hear-the-rivers/",
-      "source": "kashmirreader.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Police to review cybersecurity law as attacks on critical infrastructure exceed 10 , 000 a day",
+      "url": "https://macaudailytimes.com.mo/police-to-review-cybersecurity-law-as-attacks-on-critical-infrastructure-exceed-10000-a-day.html",
+      "source": "macaudailytimes.com.mo",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Technology",
-      "title": "Ghana urged to copy Australia under - 16 social media ban – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/19/ghana-urged-to-copy-australias-under-16-social-media-ban-39/",
-      "source": "ghanamma.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "A Detroit Suburb Top Cops Used Flock Cameras To Track a Critic , a Federal Lawsuit Says",
+      "url": "https://reason.com/2026/12/23/a-detroit-suburbs-top-cops-used-flock-cameras-to-track-a-critic-a-federal-lawsuit-says/",
+      "source": "reason.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Technology",
-      "title": "Warren County Welding Students Turn Creativity into Gifts",
-      "url": "https://www.erienewsnow.com/news/warren-county-welding-students-turn-creativity-into-gifts/article_352d1dee-2cc3-4319-bf7d-33630a7b96a0.html",
-      "source": "erienewsnow.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Is AI ruining the magic of Christmas ? What happens when a kid asks  Is Santa real  ",
+      "url": "https://fox8tv.com/news/nation-world/is-ai-ruining-the-magic-of-christmas-what-happens-when-a-kid-asks-is-santa-real-chatgpt-claude-gemini",
+      "source": "fox8tv.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Technology",
-      "title": "Andrew Garfield on how he prepared to play OpenAI CEO Sam Altman in  Artificial  – ALT AZ 93 . 3",
-      "url": "https://altaz933.com/andrew-garfield-on-how-he-prepared-to-play-openai-ceo-sam-altman-in-artificial/",
-      "source": "altaz933.com",
-      "date": "2026-12-19T01:00:00Z"
-    },
-    {
-      "category": "Technology",
-      "title": "IT minister on why govt wants to question Meta over its  restrictive  WhatsApp AI policy",
-      "url": "https://economictimes.indiatimes.com/tech/technology/it-minister-on-why-govt-wants-to-question-meta-over-its-restrictive-whatsapp-ai-policy/articleshow/136859122.cms",
-      "source": "economictimes.indiatimes.com",
-      "date": "2026-12-19T01:00:00Z"
-    },
-    {
-      "category": "Technology",
-      "title": "  The goal is to survive : one man bid to climb Everest alone in the depths of winter",
-      "url": "https://www.aol.co.uk/articles/goal-survive-one-man-bid-001521000.html",
-      "source": "aol.co.uk",
-      "date": "2026-12-19T01:00:00Z"
-    },
-    {
-      "category": "Technology",
-      "title": "Company withdraws request tied to AI Inference Center in Surfside Beach",
-      "url": "https://wpde.com/news/local/company-withdraws-request-tied-to-ai-inference-center-in-surfside-beach",
-      "source": "wpde.com",
-      "date": "2026-12-19T01:00:00Z"
-    },
-    {
-      "category": "Technology",
-      "title": "Harnessing AI and InsurTech to accelerate market expansion and service delivery in West Africa – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/19/harnessing-ai-and-insurtech-to-accelerate-market-expansion-and-service-delivery-in-west-africa-24/",
-      "source": "ghanamma.com",
-      "date": "2026-12-19T01:00:00Z"
-    },
-    {
-      "category": "Technology",
-      "title": "Atlantic . Net CEO : 10 Tech Predictions That Will Shape AI , Cybersecurity and Infrastructure in 2027",
-      "url": "https://www.prnewswire.com/news-releases/atlanticnet-ceo-10-tech-predictions-that-will-shape-ai-cybersecurity-and-infrastructure-in-2027-302972104.html",
+      "title": "Antengene Triggers the Full USD 20 Million Near - Term Milestone Payments Under the Global License Agreement with UCB for ATG - 201",
+      "url": "https://www.prnewswire.com/news-releases/antengene-triggers-the-full-usd-20-million-near-term-milestone-payments-under-the-global-license-agreement-with-ucb-for-atg-201-302974373.html",
       "source": "prnewswire.com",
-      "date": "2026-12-19T01:00:00Z"
+      "date": "2026-12-24T01:15:00Z"
+    },
+    {
+      "category": "Technology",
+      "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
+      "url": "https://www.whec.com/ap-top-news/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go/",
+      "source": "whec.com",
+      "date": "2026-12-24T01:15:00Z"
+    },
+    {
+      "category": "Technology",
+      "title": "Is AI ruining the magic of Christmas ? What happens when a kid asks  Is Santa real  ",
+      "url": "https://ktxs.com/news/nation-world/is-ai-ruining-the-magic-of-christmas-what-happens-when-a-kid-asks-is-santa-real-chatgpt-claude-gemini",
+      "source": "ktxs.com",
+      "date": "2026-12-24T01:15:00Z"
+    },
+    {
+      "category": "Technology",
+      "title": "Let kindness be contagious this Christmas",
+      "url": "https://www.standard-freeholder.com/opinion/community-editorial-board-kindness-contagious-christmas/",
+      "source": "standard-freeholder.com",
+      "date": "2026-12-24T01:15:00Z"
+    },
+    {
+      "category": "Technology",
+      "title": "Coy Set to Host Data Locally , Opens to Customers in January – THISDAYLIVE",
+      "url": "https://www.thisdaylive.com/2026/12/24/coy-set-to-host-data-locally-opens-to-customers-in-january/",
+      "source": "thisdaylive.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "Bipartisan No Betting on Patients Act Would Ban Wagers on Clinical Trials and FDA Drug Approval Decisions",
-      "url": "https://www.medicaldaily.com/no-betting-patients-act-clinical-trial-fda-bets-482560",
-      "source": "medicaldaily.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Report : FBS Schools Owe Fired Coaches Over $148 Million",
+      "url": "https://knst.iheart.com/content/2026-12-23-report-fbs-schools-owe-fired-coaches-over-148-million/",
+      "source": "knst.iheart.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "Michael Jordan 1998 Eastern Conference Finals jersey to highlight Sotheby auction",
-      "url": "https://artdaily.com/news/204239/Michael-Jordan-1998-Eastern-Conference-Finals-jersey-to-highlight-Sotheby-s-auction",
-      "source": "artdaily.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Victory Lap with Jessica Lapachinski : The right way",
+      "url": "https://amherstbulletin.com/2026/12/23/victory-lap-with-jessica-lapachinski-the-right-way/",
+      "source": "amherstbulletin.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "NCAA Seeks To Block Texas Tech QB From Playoff Game",
-      "url": "https://talkradio1080.iheart.com/content/2026-12-18-ncaa-seeks-to-block-texas-tech-qb-from-playoff-game/",
-      "source": "talkradio1080.iheart.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Clint Eastwood : Critic Appreciation of the Late Actor - Director",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-critics-appreciation-actor-director-1236783528/",
+      "source": "hollywoodreporter.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "Snoop Dogg and Roc Nation Lenny S . Join South Florida Rap Film  Savage Land as Executive Producers",
-      "url": "https://v1019.com/2026/12/18/snoop-dogg-and-roc-nations-lenny-s-join-south-florida-rap-film-savage-lands-as-executive-producers/",
-      "source": "v1019.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Report : FBS Schools Owe Fired Coaches Over $148 Million",
+      "url": "https://969thegame.iheart.com/content/2026-12-23-report-fbs-schools-owe-fired-coaches-over-148-million/",
+      "source": "969thegame.iheart.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "Appeals court rejects NCAA request , Castellanos remains eligible for Saturday game",
-      "url": "https://www.kcbd.com/2026/12/18/ncaa-asks-appeals-court-stop-order-that-granted-castellanos-eligibility/",
-      "source": "kcbd.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Report : FBS Schools Owe Fired Coaches Over $148 Million",
+      "url": "https://kxno.iheart.com/content/2026-12-23-report-fbs-schools-owe-fired-coaches-over-148-million/",
+      "source": "kxno.iheart.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "Police sponsor three girls for National Sqay Cship outside J & K",
-      "url": "https://kashmirreader.com/2026/12/19/police-sponsor-three-girls-for-national-sqay-cship-outside-jk/",
-      "source": "kashmirreader.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Hattiesburg to be represented at Rose Parade in California",
+      "url": "https://www.wdam.com/2026/12/24/hattiesburg-be-represented-rose-parade-california/",
+      "source": "wdam.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "Alice Huang spotted in Shanghai as she attempts to rebuild business after Jensen Huang affair row : Report",
-      "url": "https://www.hindustantimes.com/world-news/us-news/alice-huang-spotted-in-shanghai-as-she-attempts-to-rebuild-business-after-nvidia-jensen-huang-affair-row-report-101797634586628.html",
+      "title": "Former UFC Champ Dustin Poirier Reveals Brain Damage",
+      "url": "https://kxno.iheart.com/content/2026-12-23-former-ufc-champ-dustin-poirier-reveals-brain-damage/",
+      "source": "kxno.iheart.com",
+      "date": "2026-12-24T01:15:00Z"
+    },
+    {
+      "category": "Sports",
+      "title": "Trump says Eisenkot and Netanyahu are  like twin on Iran despite differences over military action",
+      "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-eisenkot-and-netanyahu-are-like-twins-on-iran-despite-differences-over-military-action-101798066717024.html",
       "source": "hindustantimes.com",
-      "date": "2026-12-19T01:00:00Z"
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "Bob Wischusen , Louis Riddick stump for bowl games future",
-      "url": "https://awfulannouncing.com/espn/bob-wischusen-louis-riddick-bowl-games-future-gasparilla-bowl.html",
-      "source": "awfulannouncing.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Report : FBS Schools Owe Fired Coaches Over $148 Million",
+      "url": "https://powertalk1360.iheart.com/content/2026-12-23-report-fbs-schools-owe-fired-coaches-over-148-million/",
+      "source": "powertalk1360.iheart.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "Russell throws 4 TD passes in No . 13 Alabama Gasparilla Bowl win over Cincinnati",
-      "url": "https://www.wtvm.com/2026/12/18/russell-throws-4-td-passes-no-13-alabamas-gasparilla-bowl-win-over-cincinnati/",
-      "source": "wtvm.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Frank Martin speaks out after parting ways with UMass",
+      "url": "https://amherstbulletin.com/2026/12/23/frank-martin-speaks-out-after-parting-ways-with-umass/",
+      "source": "amherstbulletin.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "NBC exec likens Mike Tirico versatility to Shohei Ohtani",
-      "url": "https://awfulannouncing.com/nbc/molly-solomon-mike-tirico-shohei-ohtani-comparison.html",
-      "source": "awfulannouncing.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Healey says yes to federal scholarship tax credit , but not until 2028",
+      "url": "https://www.wcvb.com/article/healey-says-yes-to-federal-scholarship-tax-credit-but-not-until-2028/74785257",
+      "source": "wcvb.com",
+      "date": "2026-12-24T01:15:00Z"
     },
     {
       "category": "Sports",
-      "title": "bet365 Is Coming to New York : What Jets Fans Need to Know Before the 2027 Launch",
-      "url": "https://www.jetnation.com/2026/12/18/bet365-is-coming-to-new-york-what-jets-fans-need-to-know-before-the-2027-launch/",
-      "source": "jetnation.com",
-      "date": "2026-12-19T01:00:00Z"
-    },
-    {
-      "category": "Sports",
-      "title": "WFAN Shaun Morash has absolute worst Knicks take",
-      "url": "https://awfulannouncing.com/radio/wfan-shaun-morash-knicks-championship.html",
-      "source": "awfulannouncing.com",
-      "date": "2026-12-19T01:00:00Z"
+      "title": "Report : FBS Schools Owe Fired Coaches Over $148 Million",
+      "url": "https://wccfradio.iheart.com/content/2026-12-23-report-fbs-schools-owe-fired-coaches-over-148-million/",
+      "source": "wccfradio.iheart.com",
+      "date": "2026-12-24T01:15:00Z"
     }
   ]
 }
